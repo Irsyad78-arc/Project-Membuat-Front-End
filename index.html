@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Rak Buku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Aplikasi Rak Buku 📚</h1>
+    </header>
+
+    <main>
+        <section class="search_section">
+            <h2>Cari Buku</h2>
+            <form id="searchBook" data-testid="searchBookForm">
+                <div class="input">
+                    <label for="searchBookTitle">Judul</label>
+                    <input id="searchBookTitle" type="text" data-testid="searchBookFormTitleInput">
+                </div>
+                <button id="searchSubmit" type="submit" data-testid="searchBookFormSubmitButton">
+                    Cari
+                </button>
+            </form>
+        </section>
+        
+        <section class="input_section">
+            <h2>Masukkan Buku Baru</h2>
+            <form id="inputBook" data-testid="bookForm">
+                <div class="input">
+                    <label for="inputBookTitle">Judul</label>
+                    <input id="inputBookTitle" type="text" required data-testid="bookFormTitleInput">
+                </div>
+                <div class="input">
+                    <label for="inputBookAuthor">Penulis</label>
+                    <input id="inputBookAuthor" type="text" required data-testid="bookFormAuthorInput">
+                </div>
+                <div class="input">
+                    <label for="inputBookYear">Tahun</label>
+                    <input id="inputBookYear" type="number" required data-testid="bookFormYearInput">
+                </div>
+                <div class="input_inline">
+                    <label for="inputBookIsComplete">Selesai Dibaca</label>
+                    <input id="inputBookIsComplete" type="checkbox" data-testid="bookFormIsCompleteCheckbox">
+                </div>
+                <button id="bookSubmit" type="submit" data-testid="bookFormSubmitButton">
+                    Masukkan Buku ke Rak <span>(Belum Selesai Dibaca)</span>
+                </button>
+            </form>
+        </section>
+
+        <div class="book_shelf">
+            <h2>Belum Selesai Dibaca 📖</h2>
+            <div id="incompleteBookshelfList" class="book_list" data-testid="incompleteBookList">
+                </div>
+        </div>
+
+        <div class="book_shelf">
+            <h2>Selesai Dibaca ✅</h2>
+            <div id="completeBookshelfList" class="book_list" data-testid="completeBookList">
+                </div>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
